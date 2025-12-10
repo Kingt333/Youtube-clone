@@ -1,0 +1,64 @@
+.one {
+  background-color: lightblue;
+  height: 100px;
+  width: 100px;
+  display: inline-block;
+  position: relative;
+
+}
+
+.two {
+  background-color: lightcoral;
+  display: inline-block;
+  height: 100px;
+  width: 100px;
+}
+
+.content {
+  border: 1px solid black;
+  height: 100px;
+  width: 600px;
+  margin-left: 400px;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.first {
+  background-color: lightblue;
+  height: 100px;
+  width: 100px;
+  display: inline-flexbox;
+
+}
+
+.second {
+  background-color: lightcoral;
+  width: 100px;
+  height: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  display: inline-flexbox;
+}
+
+.third {
+  background-color: lightblue;
+  width: 100px;
+  height: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  display: inline-flexbox;
+}
+
+
+  .one .kuku  {
+  position: absolute;
+  color: #fff;
+  background-color: gray;
+  opacity: 0;
+
+}
+
+.one:hover .kuku {
+  opacity: 1;
+}
